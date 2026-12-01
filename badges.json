@@ -1,18 +1,15 @@
 {
     "badges": {
         "1931431571": "developer",
-        "2116956901": "supporter",
         "5893516768": "developer"
     },
     "comments": {
-        "2116956901": "by Outside Company"
     },
     "expiresAt": {
     },
     "nextNumber": 4,
     "numbers": {
         "1931431571": 2,
-        "2116956901": 3,
         "5893516768": 1
     },
     "version": 1
