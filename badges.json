@@ -2,15 +2,17 @@
   "badges": {
     "1931431571": "developer",
     "5893516768": "developer",
-    "6050715465": "developer"
+    "6050715465": "developer",
+    "1006050715465": "developer"
   },
   "comments": {},
   "expiresAt": {},
-  "nextNumber": 5,
+  "nextNumber": 6,
   "numbers": {
     "1931431571": 2,
     "5893516768": 1,
-    "6050715465": 4
+    "6050715465": 4,
+    "1006050715465": 5
   },
   "version": 1
 }
